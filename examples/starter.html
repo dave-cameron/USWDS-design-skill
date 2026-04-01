@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Program Name | Agency Name</title>
+  <script src="https://unpkg.com/@uswds/uswds@3.13.0/dist/js/uswds-init.min.js"></script>
+  <link rel="stylesheet" href="https://unpkg.com/@uswds/uswds@3.13.0/dist/css/uswds.min.css">
+</head>
+<body>
+
+  <!-- ============================================================
+       BANNER — Required on all federal agency websites
+       ============================================================ -->
+  <section class="usa-banner" aria-label="Official website of the United States government">
+    <div class="usa-accordion">
+      <header class="usa-banner__header">
+        <div class="usa-banner__inner">
+          <div class="grid-col-auto">
+            <img
+              aria-hidden="true"
+              class="usa-banner__header-flag"
+              src="https://unpkg.com/@uswds/uswds@3.13.0/dist/img/us_flag_small.png"
+              alt="U.S. flag"
+            >
+          </div>
+          <div class="grid-col-fill tablet:grid-col-auto" aria-hidden="true">
+            <p class="usa-banner__header-text">An official website of the United States government</p>
+            <p class="usa-banner__header-action">Here's how you know</p>
+          </div>
+          <button
+            type="button"
+            class="usa-accordion__button usa-banner__button"
+            aria-expanded="false"
+            aria-controls="gov-banner-default"
+          >
+            <span class="usa-banner__button-text">Here's how you know</span>
+          </button>
+        </div>
+      </header>
+      <div class="usa-banner__content usa-accordion__content" id="gov-banner-default" hidden>
+        <div class="grid-row grid-gap-lg">
+          <div class="usa-banner__guidance tablet:grid-col-6">
+            <img class="usa-banner__icon usa-media-block__img" src="https://unpkg.com/@uswds/uswds@3.13.0/dist/img/icon-dot-gov.svg" role="img" alt="Dot gov" aria-hidden="true">
+            <div class="usa-media-block__body">
+              <p><strong>Official websites use .gov</strong><br>A <strong>.gov</strong> website belongs to an official government organization in the United States.</p>
+            </div>
+          </div>
+          <div class="usa-banner__guidance tablet:grid-col-6">
+            <img class="usa-banner__icon usa-media-block__img" src="https://unpkg.com/@uswds/uswds@3.13.0/dist/img/icon-https.svg" role="img" alt="Https" aria-hidden="true">
+            <div class="usa-media-block__body">
+              <p><strong>Secure .gov websites use HTTPS</strong><br>A <strong>lock</strong> or <strong>https://</strong> means you've safely connected to the .gov website.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       HEADER — Basic
+       ============================================================ -->
+  <header class="usa-header usa-header--basic">
+    <div class="usa-nav-container">
+      <div class="usa-navbar">
+        <div class="usa-logo">
+          <em class="usa-logo__text">
+            <a href="/" title="Agency Name">Agency Name</a>
+          </em>
+        </div>
+        <button type="button" class="usa-menu-btn">Menu</button>
+      </div>
+      <nav aria-label="Primary navigation" class="usa-nav">
+        <button type="button" class="usa-nav__close">
+          <img src="https://unpkg.com/@uswds/uswds@3.13.0/dist/img/usa-icons/close.svg" role="img" alt="Close">
+        </button>
+        <ul class="usa-nav__primary usa-accordion">
+          <li class="usa-nav__primary-item">
+            <a href="#" class="usa-nav__link"><span>Home</span></a>
+          </li>
+          <li class="usa-nav__primary-item">
+            <a href="#" class="usa-nav__link"><span>Services</span></a>
+          </li>
+          <li class="usa-nav__primary-item">
+            <a href="#" class="usa-nav__link"><span>About</span></a>
+          </li>
+          <li class="usa-nav__primary-item">
+            <a href="#" class="usa-nav__link"><span>Contact</span></a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ============================================================
+       MAIN CONTENT
+       ============================================================ -->
+  <main id="main-content">
+
+    <!-- Hero Section -->
+    <section class="usa-section usa-section--dark bg-primary-darker">
+      <div class="grid-container">
+        <div class="grid-row">
+          <div class="grid-col-12 tablet:grid-col-8">
+            <h1 class="font-heading-2xl text-white margin-top-0">
+              Help is available for eligible residents
+            </h1>
+            <p class="font-body-lg text-base-lighter margin-bottom-4">
+              Find out if you qualify for benefits, apply online, and get support from a local service center near you.
+            </p>
+            <a href="#apply" class="usa-button usa-button--big">Check your eligibility</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Alert (example: informational notice) -->
+    <section class="grid-container margin-top-4">
+      <div class="usa-alert usa-alert--info" role="region" aria-label="Application notice">
+        <div class="usa-alert__body">
+          <h4 class="usa-alert__heading">Applications are open through December 31, 2025</h4>
+          <p class="usa-alert__text">
+            Submit your application before the deadline to be considered for the current program cycle.
+            <a class="usa-link" href="#">Learn about the process.</a>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- How it works — Process list -->
+    <section class="usa-section" id="how-it-works">
+      <div class="grid-container">
+        <h2 class="font-heading-xl margin-top-0">How it works</h2>
+        <ol class="usa-process-list">
+          <li class="usa-process-list__item">
+            <h3 class="usa-process-list__heading">Check your eligibility</h3>
+            <p>Answer a few questions to find out if you qualify. It takes about 5 minutes and no documents are required at this step.</p>
+          </li>
+          <li class="usa-process-list__item">
+            <h3 class="usa-process-list__heading">Submit your application</h3>
+            <p>Complete the online form and upload your supporting documents. You will receive a confirmation number when your application is received.</p>
+          </li>
+          <li class="usa-process-list__item">
+            <h3 class="usa-process-list__heading">Get a decision</h3>
+            <p>Most applications are reviewed within 10 business days. You will be notified by email and mail when a decision is made.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- CTA / Sign-up Form -->
+    <section class="usa-section bg-base-lightest" id="apply">
+      <div class="grid-container">
+        <div class="grid-row">
+          <div class="grid-col-12 tablet:grid-col-6">
+            <h2 class="font-heading-xl margin-top-0">Start your application</h2>
+            <p class="font-body-md">Enter your information below to begin. All fields are required.</p>
+            <form class="usa-form usa-form--large">
+              <label class="usa-label" for="full-name">Full name</label>
+              <input class="usa-input" id="full-name" name="full-name" type="text" autocomplete="name">
+
+              <label class="usa-label" for="email">Email address</label>
+              <input class="usa-input" id="email" name="email" type="email" autocomplete="email">
+
+              <label class="usa-label" for="zip">ZIP code</label>
+              <input class="usa-input usa-input--medium" id="zip" name="zip" type="text" inputmode="numeric" autocomplete="postal-code">
+
+              <button type="submit" class="usa-button margin-top-3">Begin application</button>
+            </form>
+          </div>
+          <div class="grid-col-12 tablet:grid-col-5 tablet:grid-offset-1 margin-top-4 tablet:margin-top-0">
+            <div class="usa-summary-box">
+              <div class="usa-summary-box__body">
+                <h3 class="usa-summary-box__heading">What you may need</h3>
+                <div class="usa-summary-box__text">
+                  <ul class="usa-list">
+                    <li>Photo ID (driver's license or passport)</li>
+                    <li>Proof of address (utility bill or lease)</li>
+                    <li>Income documentation (pay stubs or tax return)</li>
+                    <li>Social Security number</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================================================
+       FOOTER — Slim
+       ============================================================ -->
+  <footer class="usa-footer usa-footer--slim">
+    <div class="grid-container usa-footer__return-to-top">
+      <a href="#">Return to top</a>
+    </div>
+    <div class="usa-footer__primary-section">
+      <div class="grid-container">
+        <div class="grid-row grid-gap">
+          <div class="grid-col-12 tablet:grid-col-4">
+            <nav class="usa-footer__nav" aria-label="Footer navigation">
+              <ul class="grid-row usa-list usa-list--unstyled">
+                <li class="grid-col-12 tablet:grid-col-6 usa-footer__primary-content">
+                  <a class="usa-footer__primary-link" href="#">About</a>
+                </li>
+                <li class="grid-col-12 tablet:grid-col-6 usa-footer__primary-content">
+                  <a class="usa-footer__primary-link" href="#">Contact</a>
+                </li>
+                <li class="grid-col-12 tablet:grid-col-6 usa-footer__primary-content">
+                  <a class="usa-footer__primary-link" href="#">Accessibility</a>
+                </li>
+                <li class="grid-col-12 tablet:grid-col-6 usa-footer__primary-content">
+                  <a class="usa-footer__primary-link" href="#">Privacy policy</a>
+                </li>
+              </ul>
+            </nav>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="usa-footer__secondary-section">
+      <div class="grid-container">
+        <p class="font-body-3xs text-base">
+          An official website of the United States government
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/@uswds/uswds@3.13.0/dist/js/uswds.min.js"></script>
+</body>
+</html>
